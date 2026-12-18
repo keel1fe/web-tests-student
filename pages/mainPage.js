@@ -1,10 +1,14 @@
 import { BasePage } from './basePage.js';
+<<<<<<< HEAD
 import { AdvertisementCard } from './advertisementCard.js';
+=======
+>>>>>>> ac7002410c570b231f642e6c366cbb9c3b0fcc13
 
 export class MainPage extends BasePage {
   constructor(page) {
     super(page);
     this.loginButton = page.locator('[data-marker="login-button-desktop"]');
+<<<<<<< HEAD
     this.userMenuButton = page.locator('[data-marker="user-menu-button"]');
     this.profileLink = page.locator('[data-marker="profile-link"]');
     this.createButton = page.locator('[data-marker="create-ad-button-desktop"]');
@@ -44,3 +48,16 @@ export class MainPage extends BasePage {
     return new AdvertisementCard(this.page, id);
   }
 }
+=======
+    this.profileMenu = page.locator('[data-marker="user-menu-button"]');
+    this.profileLink = page.locator('text=Профиль и настройки'); 
+  }
+  async openLogin() {
+    await this.loginButton.click();
+  }
+  async openProfile() {
+    await this.profileMenu.click();
+    await this.profileLink.click();
+  }
+}
+>>>>>>> ac7002410c570b231f642e6c366cbb9c3b0fcc13
