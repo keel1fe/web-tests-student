@@ -14,4 +14,8 @@ export class ProfilePage extends BasePage {
       exact: true,
     });
   }
+
+  async openMyAdvertisements() {
+    await this.myAdsLink.click();
+  }
 }
