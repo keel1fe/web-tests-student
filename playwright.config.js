@@ -10,7 +10,6 @@ export default defineConfig({
   expect: { timeout: 10_000 },
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
-<<<<<<< HEAD
     baseURL,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
@@ -19,13 +18,3 @@ export default defineConfig({
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
   ],
 });
-=======
-  baseURL: baseURL,
-  trace: 'retain-on-failure',
-  screenshot: 'only-on-failure',
-},
-  projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
-  ],
-});
->>>>>>> ac7002410c570b231f642e6c366cbb9c3b0fcc13

@@ -4,6 +4,7 @@ import { cardByTitle, favoriteButtonOf } from './components/adCard.js';
 export class CatalogPage extends BasePage {
   constructor(page) {
     super(page);
+    
     this.searchInput = page.locator('[data-marker="search-input"]');  }
 
   async openCatalog() {
